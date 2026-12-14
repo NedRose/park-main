@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Starlight Park · Поліфункціональний простір · Чернівці 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=24" />
+</head>
+<body class="mode-landing">
+  <!-- ==================== ЧАСТИНА 1: АРХІТЕКТУРНА ПРЕЗЕНТАЦІЯ ПРОЄКТУ ==================== -->
+  <div id="landing" class="landing">
+    <canvas id="starfield-canvas" class="landing__stars" aria-hidden="true"></canvas>
+
+    <!-- Верхня навігація -->
+    <header class="lp-nav">
+      <div class="lp-nav__brand">
+        <span class="lp-nav__spark">✦</span>
+        <span>STARLIGHT PARK</span>
+      </div>
+      <nav class="lp-nav__links" aria-label="Розділи проєкту">
+        <a href="#location" class="lp-nav__link">Локація</a>
+        <a href="#masterplan" class="lp-nav__link">Генплан і 20 зон</a>
+        <a href="#swot" class="lp-nav__link">SWOT</a>
+        <a href="#docs" class="lp-nav__link">Документація</a>
+        <a href="#pavilion" class="lp-nav__link">Павільйон</a>
+      </nav>
+      <div class="lp-nav__actions">
+        <button id="btn-sound-lp" type="button" class="lp-icon-btn" title="Звук переходу: увімк./вимк." aria-label="Звук">🔊</button>
+        <button id="btn-launch-top" type="button" class="lp-nav__cta">3D-обліт →</button>
+      </div>
+    </header>
+
+    <main class="lp-main">
+      <!-- Титульний блок -->
+      <section class="lp-hero">
+        <div class="lp-pill">✦ ЧНУ ІМ. Ю. ФЕДЬКОВИЧА · КУРСОВИЙ ПРОЄКТ · ЧЕРНІВЦІ 2026</div>
+        <h1 class="lp-hero__title">STARLIGHT<br />PARK</h1>
+        <p class="lp-hero__desc">
+          Поліфункціональний космічний простір у парку «Жовтневий» та двоповерховий павільйон-планетарій.
+          Від аналізу занедбаної ділянки й ручної клаузури до повної технічної документації, 20 тематичних зон та інтерактивного 3D-обльоту.
+        </p>
+
+        <div class="lp-passport lp-capture-box">
+          <div class="lp-passport__cell">
+            <strong class="lp-passport__val">3,8930 га</strong>
+            <span class="lp-passport__label">Площа проєктування</span>
+          </div>
+          <div class="lp-passport__cell">
+            <strong class="lp-passport__val">20 зон</strong>
+            <span class="lp-passport__label">Тематичний генплан</span>
+          </div>
+          <div class="lp-passport__cell">
+            <strong class="lp-passport__val">63%</strong>
+            <span class="lp-passport__label">Озеленення (24 526 м²)</span>
+          </div>
+          <div class="lp-passport__cell">
+            <strong class="lp-passport__val">450 осіб</strong>
+            <span class="lp-passport__label">Прогнозована місткість</span>
+          </div>
+        </div>
+
+        <div class="lp-author-strip lp-capture-box">
+          <strong>Тема:</strong> «Поліфункціональний простір» · <strong>Автор:</strong> Скляр А.С. (2 курс, 204 група, спец. 17G Архітектура та містобудування) ·
+          <strong>Керівники:</strong> Горбачова Н.П., Бойко Я.О., Ватаманюк А.І.
+        </div>
+
+        <div class="lp-hero__switches">
+          <a href="#location" class="lp-switch-card lp-capture-box">
+            <span class="lp-switch-card__num">МОДУЛЬ 01</span>
+            <strong class="lp-switch-card__title">Парк «Starlight Park»</strong>
+            <span class="lp-switch-card__sub">Локація · Генплан і 3D-макет 20 зон · Плюси й мінуси · Покриття та озеленення</span>
+          </a>
+          <a href="#pavilion" class="lp-switch-card lp-capture-box">
+            <span class="lp-switch-card__num">МОДУЛЬ 02</span>
+            <strong class="lp-switch-card__title">Павільйон «Планетарій»</strong>
+            <span class="lp-switch-card__sub">Плани 1–2 поверхів · Фасади й розріз · Конструкції · ТЕП · 3D-обліт</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!--                           МОДУЛЬ 1 · ПАРК                             -->
+      <!-- ===================================================================== -->
+      <div id="module-park" class="module-divider lp-capture-box">
+        <span class="module-divider__badge">МОДУЛЬ 1</span>
+        <div class="module-divider__info">
+          <h2 class="module-divider__title">Парк «Starlight Park»</h2>
+          <p class="module-divider__sub">Південна частина м. Чернівці · Парк «Жовтневий» · Поліфункціональний простір</p>
+        </div>
+      </div>
+
+      <!-- 01 · РОЗТАШУВАННЯ ПАРКУ + СИТУАЦІЙНА СХЕМА + ТОПОЗЙОМКА + ФОТОФІКСАЦІЯ -->
+      <section id="location" class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">01 · РОЗТАШУВАННЯ ТА МІСТОБУДІВНИЙ АНАЛІЗ</span>
+          <h3 class="lp-section__title">Місце розташування парку та ситуаційна схема</h3>
+        </div>
+
+        <div class="lp-drawings-park">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/situational-map.webp" data-caption="Ситуаційна схема розміщення ділянки в південній частині м. Чернівці (вул. Пилипа Орлика / вул. Небесної Сотні)">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/situational-map.webp" alt="Ситуаційна схема території парку в Чернівцях" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Ситуаційна схема · м. Чернівці · Вул. Пилипа Орлика та вул. Небесної Сотні</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/topo-map.webp" data-caption="Топографічна зйомка ділянки парку «Жовтневий» — перепад висот 8,5 м (від 232,21 м до 240,74 м)">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/topo-map.webp" alt="Топографічна зйомка ділянки парку" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Топографічна зйомка ділянки · Перепад рельєфу 8,5 м (232,21 м – 240,74 м)</figcaption>
+          </figure>
+        </div>
+
+        <div class="lp-info-grid-3">
+          <article class="lp-info-card lp-capture-box">
+            <span class="lp-info-card__k">ЛОКАЦІЯ</span>
+            <h4 class="lp-info-card__t">Чернівці · Парк «Жовтневий»</h4>
+            <p class="lp-info-card__p">
+              Ділянка проєктування розташована в <strong>південній частині міста Чернівці</strong>, вздовж центральної алеї парку «Жовтневий», між <strong>вул. Пилипа Орлика</strong> та <strong>вул. Небесної Сотні</strong>.
+            </p>
+          </article>
+
+          <article class="lp-info-card lp-capture-box">
+            <span class="lp-info-card__k">ОТОЧЕННЯ ТА ПОТІК</span>
+            <h4 class="lp-info-card__t">Житлова забудова та ТЦ поруч</h4>
+            <p class="lp-info-card__p">
+              Територія оточена переважно <strong>багатоквартирною житловою забудовою</strong>, поруч працює торговельний центр. У радіусі ~20 м — <strong>школа, центр здоров’я, аптека</strong>, будівля експертизи проєктів будівництва та магазин автозапчастин.
+            </p>
+          </article>
+
+          <article class="lp-info-card lp-capture-box">
+            <span class="lp-info-card__k">РЕЛЬЄФ ДІЛЯНКИ</span>
+            <h4 class="lp-info-card__t">Перепад висот 8,5 метра</h4>
+            <p class="lp-info-card__p">
+              За топографічною зйомкою найвища відмітка ділянки — <strong>240,74 м</strong>, найнижча — <strong>232,21 м</strong>. Природний схил використано для оглядової зони на пагорбі, метеоритного скалодрому та рівного майданчика під Планетарій у верхній частині.
+            </p>
+          </article>
+        </div>
+
+        <!-- Фотофіксація існуючого стану -->
+        <div class="lp-subhead">Фотофіксація існуючого стану ділянки (до проєктування)</div>
+        <div class="lp-photo-grid">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-1.webp" data-caption="Фото 1 · Покинута та потенційно небезпечна металева конструкція старого атракціону на занедбаній ділянці біля мощеної доріжки">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-1.webp" alt="Фотофіксація 1 — старий атракціон" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 1 · Покинута металева конструкція старого атракціону біля мощеної доріжки</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-2.webp" data-caption="Фото 2 · Занедбаний потічок з нерівними берегами та неблагоустроєна зелена зона без доріжок і місць для відпочинку">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-2.webp" alt="Фотофіксація 2 — занедбаний потічок" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 2 · Занедбаний потічок із нерівними берегами та неблагоустроєна зелена зона</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-3.webp" data-caption="Фото 3 · Стихійна ґрунтова стежка серед занедбаних зелених насаджень та самосіву без твердого покриття й освітлення">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-3.webp" alt="Фотофіксація 3 — ґрунтова стежка" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 3 · Стихійна ґрунтова стежка серед самосіву без твердого покриття й освітлення</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-4.webp" data-caption="Фото 4 · Зелена трансформаторна будка на відкритій ділянці — художньо обіграна у проєкті як частина Музею метеоритів">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-4.webp" alt="Фотофіксація 4 — трансформаторна будка" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 4 · Трансформаторна будка (у проєкті архітектурно інтегрована в Музей метеоритів)</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-5.webp" data-caption="Фото 5 · Зруйнована й повалена металева огорожа з графіті на занедбаній території, що створює небезпеку">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-5.webp" alt="Фотофіксація 5 — зруйнована огорожа" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 5 · Зруйнована й повалена металева огорожа з графіті на занедбаній ділянці</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/site-photo-6.webp" data-caption="Фото 6 · Занедбана зелена зона з витоптаним ґрунтом та самосівом без належного догляду, лавок і пішохідних маршрутів">
+            <div class="lp-figure__media">
+              <img src="assets/portfolio/site-photo-6.webp" alt="Фотофіксація 6 — витоптаний ґрунт" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">Фото 6 · Витоптаний ґрунт та самосів без догляду, лавок і пішохідних маршрутів</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 02 · ПОШУК ІДЕЇ ТА КЛАУЗУРА -->
+      <section id="idea" class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">02 · ПОШУК ІДЕЇ ТА КЛАУЗУРА</span>
+          <h3 class="lp-section__title">Як народилася концепція космічного парку</h3>
+        </div>
+
+        <div class="lp-split">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/klauzura-park.webp" data-caption="Клаузура парку Starlight Park — ручний пошук ідеї, космічних образів та планувальної структури">
+            <div class="lp-figure__media lp-figure__media--paper">
+              <img src="assets/portfolio/klauzura-park.webp" alt="Клаузура та пошук ідеї парку Starlight Park" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Пошук ідеї · Ручна клаузура території з першими ескізами зон і маршрутів</figcaption>
+          </figure>
+
+          <div class="lp-text-box lp-capture-box">
+            <span class="lp-card__tag">ЧОМУ САМЕ КОСМОС</span>
+            <h4 class="lp-text-box__title">Від занедбаної ділянки до Всесвіту просто неба</h4>
+            <p class="lp-text-box__p">
+              Під час обстеження ділянки в парку «Жовтневий» стало очевидно, що місту потрібен не ще один шаблонний сквер із кількома лавками, а <strong>живий тематичний простір із характером</strong>, куди хочеться приходити і дітям, і молоді, і дорослим.
+            </p>
+            <p class="lp-text-box__p">
+              Так з’явилася ідея <strong>Starlight Park</strong> — парку, де природний ландшафт та існуюче озеленення органічно поєднуються з <strong>тематикою космосу, планет і сузір’їв</strong>. Плавні алеї складаються у маршрути-сузір’я, кожна зона відкриває новий досвід — від батутного Марса й місячних кратерів до тихої галявини, кінотеатру й Планетарію.
+            </p>
+            <p class="lp-text-box__p">
+              Удень парк дарує прохолоду, спорт та ігри серед зелені, а ввечері завдяки світловим гірляндам і підсвіченим сузір’ям перетворюється на справжнє <strong>зоряне небо під ногами</strong>.
+            </p>
+            <div class="lp-chip-row">
+              <span class="lp-chip">Природа + Космос</span>
+              <span class="lp-chip">Для всіх вікових груп</span>
+              <span class="lp-chip">День і вечір</span>
+              <span class="lp-chip">Відпочинок + Пізнання</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · ГЕНЕРАЛЬНИЙ ПЛАН + КОРОТКИЙ ОПИС + ІНТЕРАКТИВНА ЕКСКУРСІЯ (20 ЗОН) -->
+      <section id="masterplan" class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">03 · ГЕНЕРАЛЬНИЙ ПЛАН ТА 20 ФУНКЦІОНАЛЬНИХ ЗОН</span>
+          <h3 class="lp-section__title">Генеральний план та інтерактивна екскурсія парком</h3>
+        </div>
+
+        <figure class="lp-figure lp-figure--full lp-capture-box" data-lightbox="assets/portfolio/masterplan-park.webp" data-caption="Генеральний план благоустрою Starlight Park із нумерацією всіх 20 функціональних зон">
+          <div class="lp-figure__media lp-figure__media--cad">
+            <img src="assets/portfolio/masterplan-park.webp" alt="Генеральний план парку Starlight Park (зони 1-20)" loading="lazy" />
+            <span class="lp-zoom-badge">⤢ Збільшити генплан</span>
+          </div>
+          <figcaption class="lp-figure__cap">Генеральний план благоустрою · Функціональне зонування території (зони 01–20)</figcaption>
+        </figure>
+
+        <div class="lp-lead-box lp-capture-box">
+          <p class="lp-lead-box__p">
+            <strong>Коротко про парк:</strong> <strong>Starlight Park</strong> — це сучасний поліфункціональний громадський простір площею <strong>3,8930 га</strong>, у якому 63% території відведено під збережене й оновлене озеленення. Проєкт ділить ділянку на <strong>20 логічно пов’язаних зон</strong>: активні дитячі та спортивні майданчики, тематичні планетарні простори, музей метеоритів, кафе із закритим космічним кінотеатром, тихі зони відпочинку серед дерев і головну архітектурну домінанту — двоповерховий <strong>Планетарій</strong>.
+          </p>
+        </div>
+
+        <!-- Інтерактивна 3D-модель усього парку з усіма 20 зонами під цифрами 01–20 -->
+        <div class="lp-subhead">Інтерактивна 3D-екскурсія парком · Натисни на цифру зони (01–20) або обертай модель на 360°</div>
+        <div id="park-3d-shell" class="p3d-shell lp-capture-box">
+          <div id="park-3d-viewport" class="p3d-stage" aria-label="Інтерактивна 3D-модель парку Starlight Park">
+            <canvas id="park-3d-canvas" class="p3d-canvas"></canvas>
+            <div id="park-3d-pins" class="p3d-pins" aria-label="Мітки 20 зон парку"></div>
+
+            <!-- Верхня панель керування 3D-моделлю -->
+            <div class="p3d-topbar">
+              <span class="p3d-badge">3D-МОДЕЛЬ ПАРКУ · 360° · ↺ ОБЕРТАЙ МИШЕЮ</span>
+              <div class="p3d-modes" role="group" aria-label="Показати або сховати цифри зон">
+                <button id="p3d-toggle-pins" type="button" class="p3d-btn is-active" title="Показати/сховати цифри 20 зон на моделі">Цифри 01–20</button>
+              </div>
+            </div>
+
+            <!-- Праві кнопки керування зумом, скиданням і розгортанням -->
+            <div class="p3d-tools">
+              <button id="p3d-zoom-in" type="button" class="p3d-tool-btn" title="Наблизити" aria-label="Наблизити">+</button>
+              <button id="p3d-zoom-out" type="button" class="p3d-tool-btn" title="Віддалити" aria-label="Віддалити">−</button>
+              <button id="p3d-reset" type="button" class="p3d-tool-btn" title="Загальний ракурс парку" aria-label="Скинути ракурс">⟲</button>
+              <button id="p3d-expand" type="button" class="p3d-tool-btn" title="Розгорнути 3D на весь екран" aria-label="На весь екран">⤢</button>
+            </div>
+          </div>
+
+          <!-- Ряд клікабельних цифр 01–20 під 3D-макетом -->
+          <div id="park-3d-zone-strip" class="p3d-zone-strip" role="tablist" aria-label="Зони парку 01–20"></div>
+
+          <!-- Повний опис обраної зони (тексти інтерактивної екскурсії парком) -->
+          <div id="park-3d-info" class="p3d-detail" aria-live="polite">
+            <span id="park-3d-info-num" class="p3d-detail__num">01</span>
+            <div class="p3d-detail__body">
+              <h4 id="park-3d-info-title" class="p3d-detail__title">Світлячкова галявина</h4>
+              <p id="park-3d-info-desc" class="p3d-detail__desc">Почнемо зі Світлячкової галявини — це зона, де на землі формується світлове сузір’я. У вечірній час освітлення створює ефект зоряного неба просто під ногами відвідувачів.</p>
+            </div>
+            <div class="p3d-detail__nav">
+              <button id="p3d-prev-zone" type="button" class="p3d-nav-btn" title="Попередня зона" aria-label="Попередня зона">←</button>
+              <button id="p3d-next-zone" type="button" class="p3d-nav-btn" title="Наступна зона" aria-label="Наступна зона">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 · ПЛЮСИ ТА МІНУСИ ПАРКУ (SWOT-АНАЛІЗ ІЗ ЗАПИСКИ) -->
+      <section id="swot" class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">04 · ПЛЮСИ, МІНУСИ ТА SWOT-АНАЛІЗ</span>
+          <h3 class="lp-section__title">Сильні й слабкі сторони, можливості та загрози</h3>
+        </div>
+
+        <div class="swot-grid">
+          <article class="swot-card lp-capture-box">
+            <div class="swot-card__head">
+              <span class="swot-card__letter">S</span>
+              <div>
+                <h4 class="swot-card__title">Сильні сторони (Плюси)</h4>
+                <span class="swot-card__en">Strengths</span>
+              </div>
+            </div>
+            <ul class="swot-card__list">
+              <li>Унікальна космічна концепція, що поєднує відпочинок, розваги та пізнавальну функцію.</li>
+              <li>Різноманітність тематичних зон, присвячених планетам і космічним явищам.</li>
+              <li>Поєднання планетарію, закритого кінотеатру, кафе та дитячих ігрових майданчиків.</li>
+              <li>Використання існуючого озеленення та створення комфортних зон відпочинку.</li>
+              <li>Оригінальна система прогулянкових маршрутів у формі сузір’їв.</li>
+            </ul>
+          </article>
+
+          <article class="swot-card lp-capture-box">
+            <div class="swot-card__head">
+              <span class="swot-card__letter">W</span>
+              <div>
+                <h4 class="swot-card__title">Слабкі сторони (Мінуси)</h4>
+                <span class="swot-card__en">Weaknesses</span>
+              </div>
+            </div>
+            <ul class="swot-card__list">
+              <li>Значний перепад висот (8,5 м) ускладнює організацію пішохідних маршрутів.</li>
+              <li>Існуючі дерева обмежують можливості планування окремих зон.</li>
+              <li>Тематичне обладнання потребує додаткових витрат на встановлення й обслуговування.</li>
+              <li>Планетарій та кінотеатр потребують спеціального обладнання й електропостачання.</li>
+            </ul>
+          </article>
+
+          <article class="swot-card lp-capture-box">
+            <div class="swot-card__head">
+              <span class="swot-card__letter">O</span>
+              <div>
+                <h4 class="swot-card__title">Можливості</h4>
+                <span class="swot-card__en">Opportunities</span>
+              </div>
+            </div>
+            <ul class="swot-card__list">
+              <li>Проведення освітніх заходів, лекцій та тематичних кінопоказів.</li>
+              <li>Залучення туристів завдяки незвичайній космічній концепції парку.</li>
+              <li>Використання декоративного освітлення для створення атмосфери космосу у вечірній час.</li>
+              <li>Розширення інтерактивних зон для дітей та дорослих.</li>
+              <li>Збільшення озеленення для створення затінених місць відпочинку.</li>
+            </ul>
+          </article>
+
+          <article class="swot-card lp-capture-box">
+            <div class="swot-card__head">
+              <span class="swot-card__letter">T</span>
+              <div>
+                <h4 class="swot-card__title">Загрози та ризики</h4>
+                <span class="swot-card__en">Threats</span>
+              </div>
+            </div>
+            <ul class="swot-card__list">
+              <li>Вандалізм може пошкодити ігрові конструкції та малі архітектурні форми.</li>
+              <li>Несприятливі погодні умови обмежують використання відкритих зон.</li>
+              <li>Нестача фінансування може ускладнити реалізацію проєкту.</li>
+              <li>Відсутність регулярного обслуговування може призвести до зношення обладнання.</li>
+              <li>Складний рельєф може ускладнювати доступність окремих зон для маломобільних груп населення.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 · ПРОЄКТНА ДОКУМЕНТАЦІЯ, РОЗМІРИ ДОРІЖОК, ПОКРИТТЯ, ДЕРЕВА ТА ТЕП -->
+      <section id="docs" class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">05 · ПРОЄКТНА ДОКУМЕНТАЦІЯ ТА БЛАГОУСТРІЙ</span>
+          <h3 class="lp-section__title">Доріжки, безпечні покриття, дерева та ТЕП парку</h3>
+        </div>
+
+        <!-- Таблиця ТЕП парку -->
+        <div class="lp-table-wrap lp-capture-box">
+          <table class="lp-table">
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Техніко-економічний показник парку</th>
+                <th>Значення</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>01</td><td>Площа території проєктування</td><td>3,8930 га</td></tr>
+              <tr><td>02</td><td>Площа озеленення (63% території)</td><td>24 526 м²</td></tr>
+              <tr><td>03</td><td>Площа забудови та тематичних об’єктів (23% території)</td><td>8 954 м²</td></tr>
+              <tr><td>04</td><td>Площа замощення доріжок і площ (14% території)</td><td>5 450 м²</td></tr>
+              <tr><td>05</td><td>Прогнозована кількість відвідувачів</td><td>450 осіб</td></tr>
+              <tr><td>06</td><td>Тимчасова автостоянка для відвідувачів</td><td>1 зона</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="lp-balance lp-capture-box">
+          <div class="lp-balance__bar" aria-label="Баланс території: 63% озеленення, 23% забудова, 14% замощення">
+            <span class="lp-balance__seg--green"></span>
+            <span class="lp-balance__seg--build"></span>
+            <span class="lp-balance__seg--pave"></span>
+          </div>
+          <div class="lp-balance__legend">
+            <span class="lp-balance__item"><span class="lp-balance__swatch lp-balance__swatch--green"></span><strong>63%</strong> Озеленення (24 526 м²)</span>
+            <span class="lp-balance__item"><span class="lp-balance__swatch lp-balance__swatch--build"></span><strong>23%</strong> Забудова та об’єкти (8 954 м²)</span>
+            <span class="lp-balance__item"><span class="lp-balance__swatch lp-balance__swatch--pave"></span><strong>14%</strong> Замощення (5 450 м²)</span>
+          </div>
+        </div>
+
+        <!-- 4 детальні таблички: доріжки, покриття, дерева/+вайб, освітлення/ДБН -->
+        <div class="lp-doc-grid">
+          <article class="lp-doc-card lp-capture-box">
+            <div class="lp-doc-card__head">
+              <h4 class="lp-doc-card__title">Пішохідні доріжки та розміри</h4>
+              <span class="lp-doc-card__badge">3,1 м / 1,8 м</span>
+            </div>
+            <ul class="lp-doc-list">
+              <li><strong>Головні прогулянкові алеї — 3,1 м:</strong> забезпечують комфортний двосторонній рух відвідувачів, сімей із візочками та інклюзивний доступ між ключовими локаціями.</li>
+              <li><strong>Другорядні доріжки — 1,8 м:</strong> ведуть у тихі зелені зони, до гойдалок, інформаційних панелей сузір’їв і місць відпочинку на схилі.</li>
+              <li><strong>Покриття алей:</strong> рівне, зносостійке та <strong>нековзке</strong> тверде мощення, безбар’єрне для маломобільних груп населення (ДБН В.2.2-40:2018).</li>
+            </ul>
+          </article>
+
+          <article class="lp-doc-card lp-capture-box">
+            <div class="lp-doc-card__head">
+              <h4 class="lp-doc-card__title">Покриття та безпека зон</h4>
+              <span class="lp-doc-card__badge">АМОРТИЗАЦІЯ</span>
+            </div>
+            <ul class="lp-doc-list">
+              <li><strong>Планета Марс (батутна зона):</strong> влаштоване спеціальне <strong>гумове амортизувальне покриття</strong>, яке пом’якшує можливі падіння та робить ігровий простір безпечним і комфортним для дітей.</li>
+              <li><strong>Метеоритний скалодром:</strong> під усією конструкцією для лазіння передбачене <strong>гумове амортизувальне покриття</strong>, що знижує ризик травм під час активних ігор.</li>
+              <li><strong>Спортивна «Планета Земля» та «Космічний майданчик»:</strong> травмобезпечні пружні покриття для тренувань і дитячих ігор; декоративне рельєфне мощення на «Поверхні Місяця».</li>
+            </ul>
+          </article>
+
+          <article class="lp-doc-card lp-capture-box">
+            <div class="lp-doc-card__head">
+              <h4 class="lp-doc-card__title">Дерева, рослини та природний вайб</h4>
+              <span class="lp-doc-card__badge">63% ЗЕЛЕНІ</span>
+            </div>
+            <ul class="lp-doc-list">
+              <li><strong>Збереження + нове озеленення:</strong> цінні існуючі насадження парку зберігаються й доповнюються видами, ідеально пристосованими до клімату Чернівців (без плодових дерев).</li>
+              <li><strong>Деревний каркас:</strong> декоративні <strong>верби, буки, клени та хвойні рослини</strong> створюють природну прохолоду, затінені зони відпочинку й покращують мікроклімат.</li>
+              <li><strong>Кольорова палітра «Космічного саду»:</strong> <strong>спірея, пухироплідник із темно-бордовим листям, гортензії, декоративні злаки, хости та гейхери</strong> формують глибокі «космічні» відтінки й фактури, які разом із вечірнім підсвічуванням задають особливу атмосферу парку.</li>
+            </ul>
+            <div class="lp-chip-row">
+              <span class="lp-chip">Декоративна верба</span>
+              <span class="lp-chip">Бук і клен</span>
+              <span class="lp-chip">Хвойні</span>
+              <span class="lp-chip">Бордовий пухироплідник</span>
+              <span class="lp-chip">Гортензії та спірея</span>
+              <span class="lp-chip">Злаки · Хости · Гейхери</span>
+            </div>
+          </article>
+
+          <article class="lp-doc-card lp-capture-box">
+            <div class="lp-doc-card__head">
+              <h4 class="lp-doc-card__title">Освітлення, МАФ і нормативи</h4>
+              <span class="lp-doc-card__badge">ДБН / ДСТУ</span>
+            </div>
+            <ul class="lp-doc-list">
+              <li><strong>Вечірня сценографія:</strong> функціональне освітлення вздовж доріжок і майданчиків + декоративне підсвічування дерев, сузір’їв, фонтана й планет для безпеки й виразного вечірнього образу.</li>
+              <li><strong>Малі архітектурні форми:</strong> лавки навколо дерев і фонтана, урни, гойдалки, інформаційні стенди сузір’їв та тематичні інсталяції в єдиній космічній стилістиці.</li>
+              <li><strong>Нормативна база:</strong> проєкт виконано згідно з ДБН Б.2.2-12:2019, ДБН Б.2.2-5:2011, ДБН В.2.2-40:2018 (інклюзивність), ДБН В.2.3-5:2018, ДБН В.2.3-15:2007 (автостоянки) та ДСП 173-96.</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Ключові візуалізації парку -->
+        <div class="lp-subhead">Візуалізації ключових зон парку</div>
+        <div class="lp-grid-2">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/0093.webp?v=19" data-caption="Зона 08 · Планета Марс — батутна зона зі спеціальним гумовим амортизувальним покриттям">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/0093.webp?v=19" alt="Планета Марс — батутна зона" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Зона 08 · Планета Марс — батутна зона з безпечним гумовим покриттям</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/0272.webp?v=19" data-caption="Зона 10 · Поверхня Місяця — декоративні кратери та зона відпочинку">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/0272.webp?v=19" alt="Поверхня Місяця" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Зона 10 · Поверхня Місяця — декоративні місячні кратери</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/0429.webp?v=19" data-caption="Зона 16 · Космічний фонтан із лавками навколо та квітниками">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/0429.webp?v=19" alt="Космічний фонтан" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Зона 16 · Космічний фонтан із лавками навколо</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/1749.webp?v=19" data-caption="Загальна панорама Starlight Park з висоти пташиного польоту">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/1749.webp?v=19" alt="Загальний вигляд Starlight Park" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Загальна панорама Starlight Park · Єдина система 20 зон і зелених алей</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===================================================================== -->
+      <!--                         МОДУЛЬ 2 · ПАВІЛЬЙОН                          -->
+      <!-- ===================================================================== -->
+      <div id="pavilion" class="module-divider module-divider--pavilion lp-capture-box">
+        <span class="module-divider__badge">МОДУЛЬ 2</span>
+        <div class="module-divider__info">
+          <h2 class="module-divider__title">Павільйон «Планетарій»</h2>
+          <p class="module-divider__sub">Тимчасова громадська споруда (Зона 18) · R 5000 мм · 16 радіальних осей · 45 відвідувачів</p>
+        </div>
+      </div>
+
+      <!-- 06 · РОЗТАШУВАННЯ ТА КОНЦЕПЦІЯ ПАВІЛЬЙОНУ -->
+      <section class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">06 · РОЗТАШУВАННЯ ТА АРХІТЕКТУРНА ІДЕЯ СПОРУДИ</span>
+          <h3 class="lp-section__title">Клаузура та опис павільйону «Планетарій»</h3>
+        </div>
+
+        <div class="lp-split">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/klauzura-pavilion.webp" data-caption="Клаузура павільйону «Планетарій» — ручний пошук круглої центричної форми, купола та інтер’єру">
+            <div class="lp-figure__media lp-figure__media--paper">
+              <img src="assets/portfolio/klauzura-pavilion.webp" alt="Клаузура павільйону Планетарій" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Клаузура павільйону «Планетарій» · Пошук силуету, подвійної покрівлі й купола</figcaption>
+          </figure>
+
+          <div class="lp-text-box lp-capture-box">
+            <span class="lp-card__tag">РОЗМІЩЕННЯ ТА ОБРАЗ</span>
+            <h4 class="lp-text-box__title">Центрична споруда у верхній відкритій частині парку</h4>
+            <p class="lp-text-box__p">
+              Павільйон розміщено у <strong>верхній, найбільш рівній частині ділянки</strong> неподалік від головного входу — на місці демонтованого старого занедбаного майданчика. Тут значно менше дерев і більш відкритий простір, що створює ідеальні умови для <strong>спостереження за справжнім зоряним небом</strong>.
+            </p>
+            <p class="lp-text-box__p">
+              <strong>Кругла центрична форма</strong> підкреслює космічну тематику й гармонійно сприймається з усіх алей парку. Особливістю споруди є <strong>багатошарова подвійна покрівля</strong> (декоративний зоряний шар + загартоване скління + верхній ярус із дерев’яних ламелей), яка переходить у виразний проєкційний купол планетарію.
+            </p>
+            <div class="lp-mini-metrics">
+              <div class="lp-mini-metric"><strong>176,715 м²</strong><span>площа забудови ТС</span></div>
+              <div class="lp-mini-metric"><strong>68,491 м²</strong><span>площа поверху</span></div>
+              <div class="lp-mini-metric"><strong>+7,900 м</strong><span>висота купола</span></div>
+              <div class="lp-mini-metric"><strong>45 осіб</strong><span>місткість</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 · ПЛАНИ 1-ГО ТА 2-ГО ПОВЕРХІВ + ДЕТАЛЬНИЙ ОПИС -->
+      <section class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">07 · ПЛАНУВАЛЬНІ РІШЕННЯ (М 1:100)</span>
+          <h3 class="lp-section__title">План 1-го та 2-го поверхів павільйону</h3>
+        </div>
+
+        <div class="lp-grid-2">
+          <!-- 1-Й ПОВЕРХ -->
+          <div class="lp-floor-card lp-capture-box">
+            <figure class="lp-figure" data-lightbox="assets/portfolio/pavilion-plan-1.webp" data-caption="План 1-го поверху павільйону «Планетарій» (М 1:100 · R 5000 · 16 осей 22,5° · S = 68,491 м²)">
+              <div class="lp-figure__media lp-figure__media--cad">
+                <img src="assets/portfolio/pavilion-plan-1.webp" alt="План 1-го поверху павільйону Планетарій" loading="lazy" />
+                <span class="lp-zoom-badge">⤢ Збільшити</span>
+              </div>
+              <figcaption class="lp-figure__cap">План 1-го поверху · М 1:100 · R 5000 · S = 68,491 м²</figcaption>
+            </figure>
+            <div class="lp-floor-card__body">
+              <span class="lp-floor-card__meta">ВИСОТА 3,300 М · ОСІ 1–16 (22,5°) ТА А–Б · ВХІД МІЖ ОСЯМИ 12–14</span>
+              <h4 class="lp-floor-card__title">Перший поверх · Хол, виставка та сервіс</h4>
+              <p class="lp-floor-card__p">
+                Кругла планувальна структура з <strong>16 радіальними осями</strong> (крок 22,5°) та двома концентричними осями А і Б забезпечує впорядкований рух відвідувачів від головного входу між осями 12–14 до всіх функціональних зон. По периметру розміщено <strong>екрани</strong>, що демонструють планети, галактики та космічні явища.
+              </p>
+              <ul class="lp-floor-legend">
+                <li><span class="lp-floor-num">1</span><div><strong>Зона очікування та виставковий простір</strong> — хвилясті лави, інтерактивні екрани й експонати по периметру холу.</div></li>
+                <li><span class="lp-floor-num">2</span><div><strong>Магазин-кіоск космічних сувенірів</strong> — центральна кругла вітрина з прикрасами, брелоками та виробами в тематиці метеоритів.</div></li>
+                <li><span class="lp-floor-num">3</span><div><strong>Роздягальня</strong> — зручне зберігання верхнього одягу та особистих речей відвідувачів.</div></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2-Й ПОВЕРХ -->
+          <div class="lp-floor-card lp-capture-box">
+            <figure class="lp-figure" data-lightbox="assets/portfolio/pavilion-plan-2.webp" data-caption="План 2-го поверху павільйону «Планетарій» (М 1:100 · Купольна зала 360° та відкритий оглядовий майданчик)">
+              <div class="lp-figure__media lp-figure__media--cad">
+                <img src="assets/portfolio/pavilion-plan-2.webp" alt="План 2-го поверху павільйону Планетарій" loading="lazy" />
+                <span class="lp-zoom-badge">⤢ Збільшити</span>
+              </div>
+              <figcaption class="lp-figure__cap">План 2-го поверху · М 1:100 · Купольна зала та оглядовий майданчик</figcaption>
+            </figure>
+            <div class="lp-floor-card__body">
+              <span class="lp-floor-card__meta">КУПОЛЬНА ЗАЛА 7,680 М / ВЕРХ КУПОЛА +7,900 М · ОСІ 1–16 ТА А–Б</span>
+              <h4 class="lp-floor-card__title">Другий поверх · Планетарій 360° та оглядова тераса</h4>
+              <p class="lp-floor-card__p">
+                Другий поверх повністю повторює круглу геометрію й систему осей першого рівня. Значна висота купола створює повноцінну атмосферу занурення у Всесвіт усередині зали та доповнюється <strong>відкритим оглядовим майданчиком</strong> на свіжому повітрі.
+              </p>
+              <ul class="lp-floor-legend">
+                <li><span class="lp-floor-num">4</span><div><strong>Відкритий оглядовий майданчик по периметру</strong> — окремий підйом зовнішніми сходами з 1-го поверху; призначений для спостереження за справжнім нічним небом і зорями через <strong>телескоп</strong>.</div></li>
+                <li><span class="lp-floor-num">5</span><div><strong>Купольна зала планетарію</strong> — головний простір під сферичною проєкційною оболонкою з кріслами, м’якими пуфами та центральним проєктором зоряного неба.</div></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 · ФАСАДИ, РОЗРІЗ, КОНСТРУКТИВНИЙ ВУЗОЛ, МАТЕРІАЛИ ТА ТЕП ПАВІЛЬЙОНУ -->
+      <section class="lp-section">
+        <div class="lp-section__head">
+          <span class="lp-eyebrow">08 · ФАСАДИ, РОЗРІЗ, КОНСТРУКЦІЇ ТА МАТЕРІАЛИ</span>
+          <h3 class="lp-section__title">Конструктивні рішення та технічні характеристики павільйону</h3>
+        </div>
+
+        <div class="lp-grid-2">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/pavilion-facade-front.webp" data-caption="Головний фасад павільйону «Планетарій» в осях 9–1 (позначки -0.200 … +7.900)">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/pavilion-facade-front.webp" alt="Головний фасад павільйону Планетарій" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Головний фасад (осі 9–1) · Колонада, купол та позначки −0.200 … +7.900</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/pavilion-facade-side.webp" data-caption="Бічний фасад павільйону «Планетарій» в осях 5–13 із зовнішніми криволінійними сходами">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/pavilion-facade-side.webp" alt="Бічний фасад павільйону Планетарій" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Бічний фасад (осі 5–13) · Зовнішні сходи на оглядовий майданчик</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/pavilion-section.webp" data-caption="Архітектурний розріз павільйону в осях 9–1 · Діаметр ядра 10 000 мм, висота купола +7.900 м">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/pavilion-section.webp" alt="Розріз павільйону Планетарій (осі 9-1)" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Розріз павільйону (осі 9–1) · Внутрішній простір 1-го та 2-го поверхів</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/portfolio/pavilion-node.webp" data-caption="Конструктивний вузол примикання стійки, стіни та плити перекриття павільйону">
+            <div class="lp-figure__media lp-figure__media--cad">
+              <img src="assets/portfolio/pavilion-node.webp" alt="Конструктивний вузол павільйону" loading="lazy" />
+              <span class="lp-zoom-badge">⤢ Збільшити</span>
+            </div>
+            <figcaption class="lp-figure__cap">Конструктивний вузол · Спирання елементів каркаса, стіни та перекриття</figcaption>
+          </figure>
+        </div>
+
+        <div class="lp-subhead">Матеріали, конструкції та ТЕП павільйону</div>
+        <div class="lp-grid-pavilion-specs">
+          <article class="lp-doc-card lp-capture-box">
+            <div class="lp-doc-card__head">
+              <h4 class="lp-doc-card__title">Конструктивна система та опорядження</h4>
+              <span class="lp-doc-card__badge">СТАЛЬ · ДЕРЕВО · БЕТОН</span>
+            </div>
+            <ul class="lp-doc-list">
+              <li><strong>Несучі стійки та балки:</strong> тонкі вертикальні металеві стійки колонади по периметру + центральне кільцеве ядро та металева балкова система з темним порошковим антикорозійним покриттям.</li>
+              <li><strong>Зовнішні стіни:</strong> легкий металевий каркас з облицюванням <strong>чорними фіброцементними панелями</strong> (стійкі до вологи й перепадів температур).</li>
+              <li><strong>Подвійна покрівля та скління:</strong> багатошарове <strong>загартоване скло із сонцезахисним покриттям</strong> на металевому каркасі для природного освітлення й захисту від перегріву.</li>
+              <li><strong>Внутрішня оболонка купола:</strong> легкі непрозорі <strong>склопластикові панелі</strong> на металевому каркасі з <strong>матовою темною поверхнею</strong> для чіткої проєкції зоряного неба.</li>
+              <li><strong>Верхній ярус із ламелей:</strong> світла <strong>термомодифікована деревина</strong> на металевій підконструкції з вентиляційними проміжками та кріпленням із нержавіючої сталі.</li>
+              <li><strong>Підлога та вузли:</strong> <strong>шліфована бетонна плита</strong> на відмітці 0,000 (базовий шар −0,200) із пило- та вологозахисним просоченням; болтові з’єднання з шайбами розраховані за <strong>Єврокодом 5 (ДСТУ-Н Б EN 1995)</strong> та ДБН В.1.2-2.</li>
+            </ul>
+          </article>
+
+          <div class="lp-table-wrap lp-capture-box">
+            <table class="lp-table">
+              <thead>
+                <tr>
+                  <th>№</th>
+                  <th>Показник павільйону (ТС)</th>
+                  <th>Значення</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>01</td><td>Площа забудови ТС</td><td>176,715 м²</td></tr>
+                <tr><td>02</td><td>Внутрішня площа поверху (R 5000)</td><td>68,491 м²</td></tr>
+                <tr><td>03</td><td>Діаметр ядра (осі 9–1)</td><td>10 000 мм</td></tr>
+                <tr><td>04</td><td>Координатна сітка</td><td>16 осей · 22,5°</td></tr>
+                <tr><td>05</td><td>Висота 1-го поверху</td><td>3,300 м</td></tr>
+                <tr><td>06</td><td>Висота купольної зали / верх купола</td><td>7,680 / 7,900 м</td></tr>
+                <tr><td>07</td><td>Проєктна місткість</td><td>45 осіб</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Візуалізації павільйону -->
+        <div class="lp-subhead">Візуалізації павільйону «Планетарій»</div>
+        <div class="lp-grid-3">
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/1446.webp?v=19" data-caption="Екстер’єр павільйону «Планетарій» — головний фасад, купол і зовнішні сходи">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/1446.webp?v=19" alt="Екстер’єр Планетарію" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">01 · Екстер’єр павільйону та зовнішні сходи</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/1471.webp?v=19" data-caption="Інтер’єр 1-го поверху Планетарію — зоряний хол, сувенірна вітрина та підвісна Сонячна система">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/1471.webp?v=19" alt="Інтер’єр 1-го поверху Планетарію" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">02 · Інтер’єр 1-го поверху · Хол і сувенірна вітрина</figcaption>
+          </figure>
+
+          <figure class="lp-figure lp-capture-box" data-lightbox="assets/scenes/1488.webp?v=19" data-caption="Інтер’єр 2-го поверху Планетарію — купольний зал 360° із зоряним проєктором">
+            <div class="lp-figure__media">
+              <img src="assets/scenes/1488.webp?v=19" alt="Інтер’єр 2-го поверху Планетарію" loading="lazy" />
+              <span class="lp-zoom-badge">⤢</span>
+            </div>
+            <figcaption class="lp-figure__cap">03 · Інтер’єр 2-го поверху · Купольний зал 360°</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ФІНАЛЬНИЙ ПОРТАЛ ЗАПУСКУ 3D-ТУРУ -->
+      <section class="lp-launch">
+        <div class="lp-launch__ring" aria-hidden="true"></div>
+        <span class="lp-eyebrow">ІНТЕРАКТИВНИЙ 3D-ВІДЕООБЛІТ · 21 ЗУПИНКА</span>
+        <h2 class="lp-launch__title">Перейти в інтерактивний 3D-обліт</h2>
+        <p class="lp-launch__sub">
+          Натисніть кнопку нижче, щоб пройти крізь просторовий перехід прямо в 3D-тур Starlight Park: усі ключові зони парку, Космічне кафе з кінотеатром та два поверхи павільйону «Планетарій».
+        </p>
+
+        <button id="btn-launch" type="button" class="launch-btn lp-capture-box">
+          <span class="launch-btn__glow" aria-hidden="true"></span>
+          <span class="launch-btn__spark">✦</span>
+          <span class="launch-btn__text">ПОЛЕТІЛИ</span>
+          <span class="launch-btn__spark">✦</span>
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <!-- Повноекранний перегляд креслень, клаузур та візуалізацій (Lightbox) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button id="lightbox-close" type="button" class="lightbox__close" aria-label="Закрити">×</button>
+    <figure class="lightbox__inner">
+      <img id="lightbox-img" class="lightbox__img" src="" alt="" />
+      <figcaption id="lightbox-cap" class="lightbox__cap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ==================== ПЕРЕХІД (КВАДРАТИКИ + Ч/Б ГІПЕРПОЛІТ) ==================== -->
+  <canvas id="warp-canvas" class="warp-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== ЧАСТИНА 2: 3D-ТУР ПО ПАРКУ ==================== -->
+  <main id="stage" class="stage" aria-label="3D-тур Starlight Park" aria-hidden="true">
+    <canvas id="park-canvas" class="stage__canvas"></canvas>
+
+    <!-- Верхня акуратна навігація у 3D-турі -->
+    <div class="tour-topbar">
+      <button id="btn-back-landing" type="button" class="tour-pill">← Про парк</button>
+      <div class="tour-topbar__right">
+        <button id="btn-toggle-cards" type="button" class="tour-pill tour-pill--icon" title="Показати/сховати назву та картку (H)" aria-label="Показати або сховати назву та картку">👁</button>
+        <button id="btn-sound-tour" type="button" class="tour-pill tour-pill--icon" title="Звук" aria-label="Звук">🔊</button>
+      </div>
+    </div>
+
+    <!-- Велика біла назва поточної зони зверху (тим самим шрифтом Unbounded, ховається кнопкою 👁 / H) -->
+    <div id="zone-banner" class="zone-banner" aria-live="polite">
+      <div class="zone-banner__veil" aria-hidden="true"></div>
+      <h2 id="zone-banner-title" class="zone-banner__title"></h2>
+    </div>
+
+    <!-- Гостра чорно-біла картка сцени -->
+    <article id="scene-card" class="glass-card" data-pos="bottom-left" aria-live="polite">
+      <div class="glass-card__shine" aria-hidden="true"></div>
+      <div class="glass-card__meta">
+        <span id="card-index" class="glass-card__index">02 / 21</span>
+        <span class="glass-card__dot" aria-hidden="true">·</span>
+        <span id="card-category" class="glass-card__category"></span>
+      </div>
+      <h3 id="card-title" class="glass-card__title"></h3>
+      <p id="card-text" class="glass-card__text"></p>
+      <div id="card-tags" class="glass-card__tags"></div>
+    </article>
+
+    <!-- Стартовий екран із назвою Starlight Park (120fps GPU-розліт літер при скролі) -->
+    <header id="hero-title" class="hero is-hidden" aria-label="Starlight Park">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__spark" aria-hidden="true">✦</div>
+        <h1 class="hero__title" aria-label="Starlight Park">
+          <span class="hero__line hero__line--top" aria-hidden="true">
+            <span class="hero__char" style="--dx:-4;--dy:-1;--d:4">S</span><span class="hero__char" style="--dx:-3;--dy:-1;--d:3">T</span><span class="hero__char" style="--dx:-2;--dy:-1;--d:2">A</span><span class="hero__char" style="--dx:-1;--dy:-1;--d:1">R</span><span class="hero__char" style="--dx:0;--dy:-1.15;--d:0">L</span><span class="hero__char" style="--dx:1;--dy:-1;--d:1">I</span><span class="hero__char" style="--dx:2;--dy:-1;--d:2">G</span><span class="hero__char" style="--dx:3;--dy:-1;--d:3">H</span><span class="hero__char" style="--dx:4;--dy:-1;--d:4">T</span>
+          </span>
+          <span class="hero__line hero__line--bottom" aria-hidden="true">
+            <span class="hero__char" style="--dx:-2.2;--dy:1;--d:2">P</span><span class="hero__char" style="--dx:-0.8;--dy:1.1;--d:0.5">A</span><span class="hero__char" style="--dx:0.8;--dy:1.1;--d:0.5">R</span><span class="hero__char" style="--dx:2.2;--dy:1;--d:2">K</span>
+          </span>
+        </h1>
+      </div>
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+      </div>
+    </header>
+
+    <!-- Мінімалістичні індикатори сцен унизу -->
+    <nav id="scene-dots" class="scene-dots" aria-label="Сцени"></nav>
+
+    <!-- Тонка смужка прогресу -->
+    <div class="stage__progress-track" aria-hidden="true">
+      <div id="progress-fill" class="stage__progress-fill"></div>
+    </div>
+  </main>
+
+  <!-- Прихований лічильник кадру (клавіша P у режимі 3D-туру) -->
+  <aside id="hud" class="hud" aria-hidden="true"></aside>
+
+  <script src="scenes-content.js?v=28" defer></script>
+  <script src="warp.js?v=26" defer></script>
+  <script src="app.js?v=26" defer></script>
+  <script>
+    (function () {
+      var loaded = false;
+      function load3D() {
+        if (loaded) return;
+        loaded = true;
+        import('./park-3d.js?v=26').then(function (m) {
+          if (m && typeof m.initPark3D === 'function') m.initPark3D();
+        });
+      }
+      var el = document.getElementById('park-3d-shell');
+      if (el && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries[0] && entries[0].isIntersecting) {
+            io.disconnect();
+            load3D();
+          }
+        }, { rootMargin: '800px 0px' });
+        io.observe(el);
+      } else {
+        window.addEventListener('load', load3D, { once: true });
+      }
+    })();
+  </script>
+</body>
+</html>

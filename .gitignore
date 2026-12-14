@@ -1,0 +1,8 @@
+zones-raw/
+remaining_prompts.txt
+update-zones.bat
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
